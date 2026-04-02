@@ -1,0 +1,151 @@
+.products{ 
+    margin-bottom:80px;
+   
+    .p1{
+// display: none;
+  text-align: justify;
+  width: 88% !important;
+@include media-up(md){
+    width: 60% !important;
+
+}
+    }
+.all-products{
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px , 1fr));
+gap: 25px;
+margin: auto;
+margin-top: 40px;
+@include media-up(md){
+gap:1px !important;
+margin-top: 40px !important;
+margin-bottom: 40px;
+margin-left: 50px !important;
+margin-right: 40px !important;
+padding-left: 70px;
+padding-right: 70px;
+transition: 0,3s;
+
+}
+
+
+.product{
+ 
+background-color: #F5E6D3;
+width: 400px;
+margin:auto;
+height: 580px;
+transition: 0.3s;
+border-radius: 3px;
+overflow: hidden;
+&:hover{
+scale: 1.01;
+cursor: pointer;
+box-shadow: 2px 2px 2px #4a2c2ab7;
+}
+// .buttom{
+// margin-bottom: 50px !important;
+// @include media-up(md){
+//     margin-bottom: 50px;
+// }
+
+// }
+//    .offer{
+//   position: absolute;
+//   background-color: #da833c;
+//   color: white;
+//   font-family: cairo;
+//   padding: 0 15px;
+// transform: rotate(-45deg);
+// z-index: 3400000000 !important;
+// top: 25px;
+// left: -35px;
+// // margin-right: 300px;
+// // margin-top: 10px;
+// text-align: center;
+
+//     }
+
+
+
+
+
+
+
+}
+.-imge{
+width: 400px;
+height: 300px;
+object-fit: cover;
+}
+.info{
+padding: 15px;
+hr{
+    margin-bottom: 10px;
+margin: 5px;
+height: 0.5px;
+border: none;
+background-color: #4a2c2ace;
+}
+ul{
+    display: flex;
+    padding: 8px;
+    list-style: none;
+    li{
+font-family: cairo;
+display: flex;
+flex-direction: column;
+padding: 20px;
+color: #474849af;
+align-items: center;
+margin-left: 10px;
+span{
+font-size: 14px;
+}   
+ }
+  }
+ .send{
+width: 100%;
+
+    }
+
+}
+.category{
+font-family: cairo;
+display: flex;
+background-color: #4a2c2ae5;
+width: fit-content;
+color: white;
+padding: 0 15px;
+border-radius: 3px;
+
+}
+h3{
+font-family: cairo !important;
+font-family: 20px;
+color: #D96C3B;
+}
+.loca{
+font-family: cairo;
+font-size: 13px;
+position: relative;
+margin-right: 15px;
+margin-bottom: 10px !important;
+color:#4a2c2ae5 ;
+&::before{
+position: absolute;
+content: "\f3c5";
+font-weight: bold;
+color: #4a2c2ae5;
+ font-family: "Font Awesome 5 Free";
+right: -15px;
+top: 50%;
+ transform: translateY(-50%);
+
+}
+
+}
+
+}
+
+}

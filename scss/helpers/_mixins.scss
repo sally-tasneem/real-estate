@@ -1,0 +1,76 @@
+
+@mixin container {
+margin-left: auto;
+margin-right: auto;
+padding-left: 15px;
+padding-right:15px;
+
+@each $breakpoint, $width in $container-widths {
+@media (min-widt: map-get($breakpoints, $breakpoint)) {
+    max-width: $width;
+      }
+   }  
+}
+.container{
+@include container;
+
+ }
+
+
+ @mixin media-up($breakpoint) {
+  @media (min-width: map-get($breakpoints , $breakpoint)){
+@content;
+
+}
+
+ }
+ @mixin flexbox($justify-content: center , $align-items: center , $flex-direction: row ) {
+display: flex;
+justify-content: $justify-content;
+align-items: $align-items;
+flex-direction: $flex-direction;
+  
+ }
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+//  .box{
+// background-color: red;
+// padding: 20px;
+// text-align: center;
+// @include container();
+
+
+
+
+// @include media-up(sm){
+// background-color: aquamarine;
+// }
+// @include media-up(md){
+// background-color: rgb(129, 134, 133);
+// }
+
+// @include media-up(lg){
+// background-color: rgb(21, 61, 48);
+// }
+
+
+//  }

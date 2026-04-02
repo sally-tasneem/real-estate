@@ -1,0 +1,18 @@
+@import './helpers/variables';
+@import './helpers/mixins';
+@import './helpers/global';
+
+@import './layout/header';
+@import './layout/footer';
+
+@import './component/buttons';
+@import './component/products';
+@import './component/testimonial';
+
+@import './pages/index';
+ @import'./component/mobile';
+
+@import './pages/single_product';
+
+
+

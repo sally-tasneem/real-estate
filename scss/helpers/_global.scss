@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+body{
+background-color: white !important;
+// height: 4500px;
+}
+a{
+    text-decoration: none;
+}
+.section-titel{
+font-size: 35px;
+color: #4a2c2ae5;
+text-align: center;
+font-family: cairo !important;
+position: relative;
+width: fit-content;
+margin: auto;
+&::before{
+position: absolute;
+content: "";
+width: 70px;
+background-color: #F5E6D3;
+right: -80px;
+top: 50%;
+height: 2px;
+
+}
+&::after{
+position: absolute;
+content: "";
+width: 70px;
+background-color: #F5E6D3;
+left: -80px;
+top: 50%;
+height: 2px;
+
+
+}
+
+}
+.section-desc{
+text-align: center;
+font-size: 18px;
+font-family: cairo !important;
+width: 60% !important;
+margin: auto;
+justify-content: center;
+margin-top: 15;}
